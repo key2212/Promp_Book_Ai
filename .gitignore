@@ -1,0 +1,51 @@
+# =========================
+# File cấu hình bí mật
+# =========================
+.env
+config/env.php
+Promp_Book_Ai/config/env.php
+
+# =========================
+# Database backup / dữ liệu xuất ra
+# =========================
+*.sql
+*.bak
+*.zip
+
+# =========================
+# Upload, backup, log
+# =========================
+uploads/
+backups/
+logs/
+
+Promp_Book_Ai/uploads/
+Promp_Book_Ai/backups/
+Promp_Book_Ai/logs/
+
+admin/uploads/
+admin/backups/
+admin/logs/
+
+# =========================
+# File hệ điều hành
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Thư viện nếu có
+# =========================
+vendor/
+node_modules/
+
+# =========================
+# File tạm
+# =========================
+*.tmp
+*.log

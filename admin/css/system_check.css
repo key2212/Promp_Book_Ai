@@ -1,0 +1,7 @@
+/*
+    LTUDWEB/admin/css/system_check.css
+    Hiện tại system_check.php chỉ redirect về ai_ops_center.php#health.
+    File này giữ lại để tránh lỗi nếu có link CSS cũ.
+*/
+
+@import url("./ai_ops_center.css");

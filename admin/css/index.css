@@ -1,0 +1,6 @@
+/*
+    LTUDWEB/admin/css/index.css
+    CSS dùng chung cho trang index admin nếu sau này cần mở rộng.
+*/
+
+@import url("./ai_ops_center.css");
